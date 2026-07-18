@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  background-color: #efe6d3;
+  color: #1c2321;
+}
+
+.postmark {
+  border: 2px solid currentColor;
+  border-radius: 999px;
+  position: relative;
+}
+
+.postmark::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border: 1px dashed currentColor;
+  border-radius: 999px;
+  opacity: 0.5;
+}
+
+.ledger-divider {
+  background-image: repeating-linear-gradient(to right, #1c2321 0, #1c2321 6px, transparent 6px, transparent 12px);
+  height: 1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
